@@ -1,0 +1,28 @@
+// Criar classe para nome, idade e tipo (guerreiro, mago, monge e ninja)
+
+class formaTipo {
+    constructor(tipo, ataque) {
+        this.tipo = tipo
+        this.ataque = ataque
+    }
+}
+
+let nome = "Aurelino"
+
+let idade = 35
+
+let guerreiro = new formaTipo("guerreiro", "espada");
+
+
+
+// let tipo = ("guerreiro", "mago", "monge", "ninja")
+
+// let ataque = ("espada", "magia", "artes marciais", "shuriken")
+
+// Metodo atacar
+
+// console.log ("O" + guerreiro + "atacou usando" + guerreiro)
+
+console.log (guerreiro)
+
+//
